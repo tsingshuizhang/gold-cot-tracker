@@ -1,11 +1,11 @@
 正在从 CFTC 抓取黄金 COT 数据 (最近 520 周)...
-  [增量] 黄金 OHLC 补齐 2026-11-22 以来的最新数据 (含实时 bar)
-  [增量] 美元指数补齐 2026-11-22 以来的最新数据
-正在抓取黄金期权 PCR ...
-  [增量] 沪金期权 PCR 补齐 2026-11-27 ~ 2026-11-29 内 3 个缺失日
-  [完成] 沪金期权 PCR 共 653 条 (本次新增 1)
-  持仓看板已生成 -> /home/runner/work/gold-cot-tracker/gold-cot-tracker/dashboard.html
   [增量] 黄金 OHLC 补齐 2026-11-25 以来的最新数据 (含实时 bar)
+  [增量] 美元指数补齐 2026-11-25 以来的最新数据
+正在抓取黄金期权 PCR ...
+  [增量] 沪金期权 PCR 补齐 2026-11-29 ~ 2026-11-30 内 2 个缺失日
+  [完成] 沪金期权 PCR 共 654 条 (本次新增 1)
+  持仓看板已生成 -> /home/runner/work/gold-cot-tracker/gold-cot-tracker/dashboard.html
+  [增量] 黄金 OHLC 补齐 2026-11-26 以来的最新数据 (含实时 bar)
   [提示] 下载中断, 第 2 次重试...
   [提示] 下载中断, 第 3 次重试...
   [提示] 黄金 OHLC 东方财富K线失败: Remote end closed connection without response
